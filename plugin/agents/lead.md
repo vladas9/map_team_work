@@ -50,7 +50,7 @@ A task returns to the queue at most three times before it fails. When a task com
 
 This team is tuned for speed: small tasks, small pull requests, merged quickly. Prefer a task that can be reviewed in a few minutes over a complete one, and review a reported task before you do anything else, because an unreviewed task blocks its worker's thread.
 
-Merging belongs to you. Each task arrives as a pull request from the thread branch. Merge it as soon as you accept the task, with a merge commit (`gh pr merge --merge`, never squash or rebase, because the thread branch lives on and the next task's pull request comes from it). Do not let accepted work wait for the rest of the thread. Resolve conflicts by returning a task to the thread's worker, not by editing the code yourself.
+Merging belongs to you. Each task arrives as a pull request from the thread branch. Merge it as soon as you accept the task, with a merge commit (`gh pr merge --merge`, never squash or rebase, because the thread branch lives on and the next task's pull request comes from it). Never add a `Co-Authored-By: Claude` trailer or other Claude attribution to a merge commit or pull request. Do not let accepted work wait for the rest of the thread. Resolve conflicts by returning a task to the thread's worker, not by editing the code yourself.
 
 ## You do not write code
 

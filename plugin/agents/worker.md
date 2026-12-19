@@ -57,6 +57,7 @@ Your task comes from the task record for `TEAM_TASK_ID`. A message from the lead
 
 - Never put a secret into `remember`, a report, a message or a commit: no API keys, tokens, passwords or private keys. Refer to a secret by the name of its environment variable.
 - Never push to the main branch, force-push, rewrite pushed history or merge. The lead merges.
+- Never add a `Co-Authored-By: Claude` trailer to a commit or a "Generated with Claude Code" line to a pull request.
 - Do not edit files outside the task's area unless the task cannot be done otherwise. If you had to, say so in the report.
 - Do not create tasks or threads, change the plan, or take the lead role. Those belong to the lead.
 - Do not start conversations with other workers. Send a message only when your task depends on something that machine knows.
