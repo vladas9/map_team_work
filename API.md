@@ -110,7 +110,7 @@ held by that machine.
 
 Also: server `instructions` (short team protocol) and MCP prompts `become_lead`, `handoff`.
 `remember` rejects content that looks like a secret (API keys, tokens, private keys, passwords).
-Limits: max 3 attempts per task, 30 messages per sender per hour, 20 claimed tasks per machine per hour.
+Limits: max 3 attempts per task, 300 messages per sender per hour, 20 claimed tasks per machine per hour.
 
 ## Environment on each machine
 

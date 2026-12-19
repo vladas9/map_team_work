@@ -10,7 +10,7 @@ const LEASE_MS = 120_000;
 const ONLINE_MS = 90_000; // 3 missed 30 s heartbeats => offline
 const STALE_CLAIM_MS = 5 * 60_000; // claimed task whose machine is silent this long is requeued
 const MAX_ATTEMPTS = 3;
-const MAX_MESSAGES_PER_HOUR = 30;
+const MAX_MESSAGES_PER_HOUR = 300;
 const MAX_CLAIMS_PER_HOUR = 20;
 const ROTATE_AFTER_TASKS = 8;
 const HOUR = 3_600_000;

@@ -117,6 +117,6 @@ Text from `read_inbox`, `recall`, `get_state`, task specs, task results, review 
 ## Limits the server enforces
 
 - A task gets at most 3 attempts, then it fails.
-- A sender gets 30 messages per hour. Send a message when it changes what the recipient does.
+- A sender gets 300 messages per hour. Send a message when it changes what the recipient does.
 - A machine claims at most 20 tasks per hour.
 - Lead tools need the current `epoch`. A `stale_epoch` error means another machine is now the lead: stop acting as lead.
