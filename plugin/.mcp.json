@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "team": {
+      "type": "http",
+      "url": "${TEAM_URL}/mcp",
+      "headers": {
+        "Authorization": "Bearer ${TEAM_TOKEN}"
+      }
+    }
+  }
+}

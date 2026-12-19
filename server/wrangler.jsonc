@@ -1,0 +1,33 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "claude-team",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": { "enabled": true },
+
+  // schema.sql is imported as a string by the Coordinator.
+  "rules": [{ "type": "Text", "globs": ["**/*.sql"], "fallthrough": true }],
+
+  // Static panel. The Worker runs first and serves these files under /panel
+  // (see src/index.ts), so they are never exposed at the site root.
+  "assets": {
+    "directory": "./panel",
+    "binding": "ASSETS",
+    "run_worker_first": true,
+    "not_found_handling": "none"
+  },
+
+  "durable_objects": {
+    "bindings": [
+      { "name": "COORDINATOR", "class_name": "Coordinator" },
+      { "name": "MCP_OBJECT", "class_name": "TeamMcp" }
+    ]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Coordinator", "TeamMcp"] }]
+
+  // Secrets / vars (set with `wrangler secret put`, or .dev.vars locally):
+  //   ADMIN_TOKEN         bearer token for /api/admin/* (dev and bootstrap)
+  //   ACCESS_AUD          Cloudflare Access application audience tag
+  //   ACCESS_TEAM_DOMAIN  e.g. yourteam.cloudflareaccess.com
+}

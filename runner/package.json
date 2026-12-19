@@ -1,0 +1,24 @@
+{
+  "name": "claude-team-runner",
+  "version": "0.1.0",
+  "description": "Runner CLI for claude-team: `team work` (worker loop) and `team lead` (lead launcher)",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "bin": { "team": "dist/src/cli.js" },
+  "files": ["dist/src", "config.example.json"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test dist/test/",
+    "prepare": "npm run build"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/ws": "^8.5.12",
+    "typescript": "^5.5.0"
+  }
+}

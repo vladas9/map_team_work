@@ -1,0 +1,7 @@
+{
+  "name": "team",
+  "version": "0.1.0",
+  "description": "Work as one team across several Claude Code machines: lead and worker roles, team protocol, hooks and the team MCP server",
+  "author": { "name": "claude-team" },
+  "keywords": ["team", "multi-agent", "orchestration", "mcp"]
+}

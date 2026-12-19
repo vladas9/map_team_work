@@ -1,0 +1,10 @@
+{
+  "repo": "/path/to/the/project/repo",
+  "worktreeRoot": "/path/to/team-worktrees",
+  "taskTimeoutMinutes": 60,
+  "claudeBin": "claude",
+  "sessionsFile": "~/.claude-team/sessions.json",
+  "baseBranch": "main",
+  "remote": "origin",
+  "claudeExtraArgs": ["--permission-mode", "acceptEdits"]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "claude-team",
+  "owner": { "name": "claude-team" },
+  "metadata": {
+    "description": "Plugin for running several Claude Code machines as one team"
+  },
+  "plugins": [
+    {
+      "name": "team",
+      "source": "./plugin",
+      "description": "Lead and worker roles, team protocol, hooks and the team MCP server for a multi-machine Claude Code team"
+    }
+  ]
+}
